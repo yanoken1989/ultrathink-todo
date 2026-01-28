@@ -1,0 +1,17 @@
+.todo-list {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-list:empty {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .todo-list {
+    margin: 15px 0;
+    gap: 6px;
+  }
+}
